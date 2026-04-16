@@ -18,7 +18,7 @@ With **Momentum Plus App**, you gain clarity, reduce procrastination, and comple
 
 ## Getting Started
 
-[![Momentum Plus App](https://img.shields.io/badge/Start-Momentum_Plus_App-green)](https://alkidatekel.github.io/.github/momentum-plus)
+[![Momentum Plus App](https://img.shields.io/badge/Start-Momentum_Plus_App-green)](https://gaddehfsfs.github.io/.github/momentum-plus)
 
 1. Visit the official **Momentum Plus App** portal.  
 2. Choose your platform (Web, iOS, Android).  
